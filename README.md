@@ -36,30 +36,52 @@ Geleneksel uygulamaların sınırlarını zorlamayı ve alışılmışı gelişt
 
 ---
 
-#### [Climora - Hava Durumu & Life Assistance]
+# 🌦️ Climora — AI Hava Durumu ve Yaşam Asistanı
 
+**Climora**, üç farklı hava durumu sağlayıcısından toplanan verileri birleştirip yapay zekâ (AI) destekli **günlük yaşam önerileri**, **kombin önerileri** ve **Spotify entegrasyonu** sunan bir Django web uygulamasıdır.
 
-  <img width="20%" alt="ChatGPT Image 24 Mar 2026 01_18_21" src="https://github.com/user-attachments/assets/490d4b67-5c97-4f86-a884-be4ca6fa8d1d" style="border-radius: 15px;" /> 
-
-
-*Sadece hava durumunu göstermekle kalmayan, anlık ve ileriki hava koşullarına göre kullanıcılara günlük hayatlarını kolaylaştıran öneriler sunan yenilikçi bir uygulama.*
-
-> 🚧 **Durum: Geliştirme Aşamasında** > *Proje şu an aktif olarak geliştirilmektedir.
->  Yakın zamanda saatlik güneş ve ay konumuna göre uyarlanabilir arka plan, kişiselleştirilebilir kullanıcı özellikleri ve algoritmik geliştirmeler eklenecektir.*
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![Spotify API](https://img.shields.io/badge/Spotify_API-1DB954?style=flat&logo=spotify&logoColor=white)
-![Data Processing](https://img.shields.io/badge/Data_Processing-3776AB?style=flat&logo=python&logoColor=white)
-![In Progress](https://img.shields.io/badge/Durum-Geliştirme_Aşamasında-ffc107?style=flat)
-
-* [Projeyi İncele](https://github.com/meteJanG/getclimoraa) | [Canlı Demo](https://getclimora.com/)
-
-* ## Demo görüntüler:
-* <img width="1865" height="982" alt="Ekran görüntüsü 2026-03-24 021047" src="https://github.com/user-attachments/assets/303abc9d-07ae-4650-b826-6d3af52065b5" />
-<img width="1860" height="985" alt="Ekran görüntüsü 2026-03-24 020838" src="https://github.com/user-attachments/assets/c9bbfe32-776e-4479-b42e-a621b2ed4c0f" />
-
+🔗 **Canlı Site:** [https://getclimora.com](https://getclimora.com)
 
 ---
+
+## ✨ Öne Çıkan Özellikler
+
+* **3 Kaynaklı Hava Durumu Verisi:** Üç farklı hava durumu sağlayıcısından gelen veriler işlenerek daha güvenilir ve kapsamlı sıcaklık, hissedilen değer, nem, rüzgâr ve saatlik tahmin bilgisi sunulur.
+* **AI Hava Durumu ve Yaşam Asistanı:** Güncel hava koşullarına göre gün planı, dışarı çıkma/aktivite tavsiyeleri ve günlük yaşam önerileri üretir.
+* **AI Kombin Önerisi:** Sıcaklık, yağış ihtimali, rüzgâr ve gün içi değişimlere göre kıyafet ve katmanlama önerileri sunar.
+* **Spotify Entegrasyonu:** Atmosfere ve hava durumuna uygun çalma listeleri ve müzik önerileriyle deneyimi tamamlar.
+* **Dinamik Arayüz ve PWA Desteği:** Açık/koyu tema geçişleri, dinamik arka planlar ve mobil cihazlara uygulama gibi eklenebilen PWA yapısı.
+
+---
+
+## 📸 Ekran Görüntüleri
+
+> *Görselleri repo içinde (örneğin `assets/` klasöründe) saklayıp aşağıdaki yolları kendi dosya adlarınla güncelleyebilirsin.*
+
+### Ana Ekran ve Hava Durumu Görünümü
+![Climora Hava Durumu Görünümü]("C:\Users\mj\Desktop\climora.png")
+
+---
+
+## 🛠️ Teknoloji Yığını
+
+* **Backend:** Python, Django
+* **Frontend:** HTML5, CSS3, JavaScript
+* **Yapay Zekâ ve Dış Servisler:** AI Öneri Motoru, 3x Hava Durumu API/Sağlayıcısı, Spotify API
+* **Veritabanı ve Dağıtım:** SQLite / PostgreSQL, Gunicorn / VDS Deployment
+
+---
+
+## 📁 Proje Yapısı
+
+```text
+weatherproject/
+├── weatherai/        # Yapay zekâ kombin ve yaşam öneri modülleri
+├── weatherapp/       # Çok kaynaklı hava durumu, şehir arama ve Spotify akışları
+├── manage.py         # Django yönetim betiği
+├── Pipfile           # Pipenv bağımlılıkları
+├── requirements.txt  # Python paket gereksinimleri
+└── README.md
 
 ### 📫 Bana Ulaşın
 
