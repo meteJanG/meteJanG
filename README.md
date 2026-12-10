@@ -59,7 +59,7 @@ Geleneksel uygulamaların sınırlarını zorlamayı ve alışılmışı gelişt
 > *Görselleri repo içinde (örneğin `assets/` klasöründe) saklayıp aşağıdaki yolları kendi dosya adlarınla güncelleyebilirsin.*
 
 ### Ana Ekran ve Hava Durumu Görünümü
-![Climora Hava Durumu Görünümü]("C:\Users\mj\Desktop\climora.png")
+![Climora Hava Durumu Görünümü](./assets/screenshot-weather.png)
 
 ---
 
