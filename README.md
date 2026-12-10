@@ -82,7 +82,7 @@ weatherproject/
 ├── Pipfile           # Pipenv bağımlılıkları
 ├── requirements.txt  # Python paket gereksinimleri
 └── README.md
-
+```
 ### 📫 Bana Ulaşın
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/metehan-g-1a65a7257/)
