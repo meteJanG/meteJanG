@@ -83,6 +83,34 @@ weatherproject/
 ├── requirements.txt  # Python paket gereksinimleri
 └── README.md
 ```
+
+
+<div align="center">
+
+<img width="2048" height="2048" alt="Gemini_Generated_Image_137df92a2eaa9598 (1)" src="https://github.com/user-attachments/assets/44da8b1e-f6a4-4973-af62-fc7d3b5ecbcf" />
+# ExcelAI
+
+**Doğal dil ile Excel tabloları oluşturan, düzenleyen ve liste bazlı takip sunan yapay zeka tablo asistanı.**
+
+[![Canlı Site](https://img.shields.io/badge/Canl%C4%B1%20Site-excel.lostqr.net-1f3a2d?style=for-the-badge)](https://excel.lostqr.net/)
+
+</div>
+
+---
+
+## Hakkında
+
+**ExcelAI**, kullanıcıların ihtiyaç duyduğu Excel dosyalarını sıfırdan tarif ederek oluşturabilmesini, tablolar üzerinde canlı düzenleme yapabilmesini ve ekip/süreç listelerini tek panelden yönetebilmesini sağlayan web uygulamasıdır. **[excel.lostqr.net](https://excel.lostqr.net/)** üzerinden erişilebilir.
+
+## Neler Sunar?
+
+- **İstemle Tablo Oluşturma:** *"Ürün, fiyat ve stok sütunları olan bir tablo oluştur..."* gibi açık ifadelerle tablo üretimi; **Satış Raporu**, **Bütçe Planı** ve **Müşteri Listesi** gibi hazır başlangıç kısayolları.
+- **Canlı Tablo Düzenleme:** Satır ve sütun ekleme (`+ Satır Ekle`, `+ Sütun Ekle`), tablo içi arama, yapay zeka üretim durumu takibi ve tek tıkla **Excel İndir** çıktısı.
+- **Süreç ve İletişim Takibi:** Şirketler, iletişim durumu ve not/durum sütunlarıyla yapılandırılmış operasyonel tablolar.
+- **Yönetim Paneli:** Birden fazla listeyi (satır/sütun sayısı ve son güncellenme zamanıyla birlikte) tek ekranda görüntüleme ve **Son değişiklikler** akışından satır bazlı düzenleme geçmişini izleme.
+
+
+
 ### 📫 Bana Ulaşın
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/metehan-g-1a65a7257/)
