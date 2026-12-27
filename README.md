@@ -88,6 +88,8 @@ weatherproject/
 <div align="center">
 
 <img width="100" height="100" alt="Gemini_Generated_Image_137df92a2eaa9598 (1)" src="https://github.com/user-attachments/assets/44da8b1e-f6a4-4973-af62-fc7d3b5ecbcf" />
+
+
 # ExcelAI
 
 **Doğal dil ile Excel tabloları oluşturan, düzenleyen ve liste bazlı takip sunan yapay zeka tablo asistanı.**
